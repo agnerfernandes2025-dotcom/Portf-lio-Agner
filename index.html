@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Agner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- IMAGENS LATERAIS -->
+    <div class="lateral-esq"></div>
+    <div class="lateral-dir"></div>
+
+    <!-- SEU MENU -->
+    <nav>
+        ...
+    </nav>
+
+    <!-- MENU FIXO -->
+   <nav>
+    <ul>
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+
+    <!-- ÍCONES DO MENU -->
+    <div class="menu-icon-esq"></div>
+    <div class="menu-icon-dir"></div>
+</nav>
+
+
+    <!-- SEÇÃO SOBRE MIM -->
+    <section id="sobre" class="secao">
+        <h1>Sobre mim</h1>
+        <p>Olá! Meu nome é <strong>Agner fernandes silveira</strong>. Sou estudante de tecnologia e estou desenvolvendo este portfólio como parte da atividade prática de Fundamentos da Programação Web. Tenho interesse em tecnologia, jogos e desenvolvimento. Gosto de aprender coisas novas e melhorar minhas habilidades.</p>
+    </section>
+
+    <!-- SEÇÃO FORMAÇÃO -->
+    <section id="formacao" class="secao">
+        <h1>Formação</h1>
+        <ul>
+            <li>Curso: Tecnologia em Ciência de Dados</li>
+            <li>Instituição: UNINTER</li>
+            <li>Idiomas: Português (nativo), Inglês (básico/intermediário)</li>
+        </ul>
+    </section>
+
+    <!-- SEÇÃO PORTFÓLIO -->
+    <section id="portfolio" class="secao">
+        <h1>Portfólio</h1>
+        <p>Aqui estão alguns dos meus projetos iniciais:</p>
+        <ul>
+            <li><a href="#">Projeto básico em HTML</a></li>
+            <li><a href="#">Mini jogo JavaScript</a></li>
+            <li><a href="#">Página de testes CSS</a></li>
+            <li><a href="#">Teste em criação de jogos em Python (unity)
+        </ul>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="secao">
+        <h1>Contato</h1>
+        <form id="formContato">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Agner fernandes silveira">
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="agnerfernandes@gmail.com">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="resultado" class="mensagem-sucesso"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
